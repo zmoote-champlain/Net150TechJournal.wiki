@@ -5,6 +5,7 @@ Take Screenshot of [one of the PCs] successfully pinging another
 			PC0 pinging PC1
  
 
+![51_1](https://user-images.githubusercontent.com/55714414/65818443-3387b880-e1df-11e9-9507-d7f92b967b86.PNG)
 Answer Questions: Inspect a Ping Request on both [PCs].  
 
 ⦁	What is the Source and Destination MAC address on the first [PC] (Sender)
