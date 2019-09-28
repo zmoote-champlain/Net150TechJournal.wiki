@@ -54,13 +54,12 @@ Using ping is useful to try to send and receive packets to a certain destination
 
 Pinging Default Gateway:
 
- ![Image of 'Pinging Default Gateway'](https://drive.google.com/file/d/1UquAutVu3DxVUaEsCmLBCdqGoznAlT1T/view?usp=sharing)
+![11_1](https://user-images.githubusercontent.com/55714414/65818375-0dfaaf00-e1df-11e9-856a-137a17bca0bc.PNG)
 
 
 Pinging www.google.com
 
- ![Image of 'Pinging www.google.com'](https://drive.google.com/file/d/1RNobOyWNEVlpOeWcxOURvKz7aXhmVeZ4/view?usp=sharing)
-
+ ![11_2](https://user-images.githubusercontent.com/55714414/65818399-31bdf500-e1df-11e9-9633-51f39c938a79.PNG)
 
 Pinging neighbor (192.168.158.128):
 
@@ -75,7 +74,7 @@ There were a total of 10 hops between my workstation in the classroom, and Googl
 
 Tracert Results showing names of Routers:
 
- ![Image of 'Tracert Results showing names of Routers'](https://drive.google.com/file/d/1F90t_0AdR-9trvBv592-gsTmqqHrXRP7/view?usp=sharing)
+![11_3](https://user-images.githubusercontent.com/55714414/65818400-31bdf500-e1df-11e9-8632-f9e6b754c03b.PNG)
 
 Running the command ‘nslookup’ does leave me with a marker which implies waiting for input, shown by > followed by the blinking cursor.
 
@@ -84,11 +83,11 @@ Entering ‘yahoo.com’ gives me a variety of Addresses, and lists the name as 
 There are a total of 12 Addresses
 
 Results of yahoo.com and youtube.com from nslookup
- ![Image of 'Results of yahoo.com and youtube.com from nslookup'](https://drive.google.com/file/d/1xGoMajjhdozRYrrVqr2m5HPFpZMdxvqe/view?usp=sharing)
+![11_4](https://user-images.githubusercontent.com/55714414/65818401-31bdf500-e1df-11e9-9b3e-4598991f8e0f.PNG)
 
 Results of champlain.edu nslookup
 
-![Image of 'Results of champlain.edu nslookup'](https://drive.google.com/file/d/1HnPvrKZNjibFzn9RbOAPP7S3EontQqyj/view?usp=sharing)
+![11_5](https://user-images.githubusercontent.com/55714414/65818402-31bdf500-e1df-11e9-8dc2-1e289003544f.PNG)
 
 Typing in champlain.edu gives a name of ‘champlain.edu’ and a single address of 184.154.210.190
 
@@ -104,7 +103,7 @@ There were a total of 9 hops between my personal system at home, and Google.
  
 Tracert Results showing names of Routers:
 
-  ![Image of 'Tracert Results showing names of Routers' ](https://drive.google.com/file/d/1llg3_1EUzbPDK1SczFY0uYnq2qsgEPm7/view?usp=sharing)
+![11_6](https://user-images.githubusercontent.com/55714414/65818403-31bdf500-e1df-11e9-8d1f-a7ed447aceec.PNG)
  
  
  Running the command ‘nslookup’ does leave me with a marker which implies waiting for input, shown by > followed by the blinking cursor.
@@ -115,13 +114,12 @@ There are a total of 12 Addresses.
 
 Results of yahoo.com and youtube.com from nslookup
 
- ![Image of 'Results of yahoo.com and youtube.com from nslookup'](https://drive.google.com/file/d/1BQJcL6H7t0Rjfsy9Xbuiz_ips3b6x1Uu/view?usp=sharing)
+![11_7](https://user-images.githubusercontent.com/55714414/65818404-31bdf500-e1df-11e9-87ce-6930f8a9fe08.PNG)
 
 
 Results of champlain.edu nslookup
 
-`<iframe src="https://drive.google.com/file/d/1qCbMSRNehfTtz24K5Ad5_ZUgUmwRBfig/preview" width="640" height="480"></iframe>`
-
+![11_8](https://user-images.githubusercontent.com/55714414/65818405-31bdf500-e1df-11e9-94f5-b3f33692b15a.PNG)
 Typing in champlain.edu gives a name of ‘champlain.edu’ and a single associated address of 184.154.210.190
 
  
