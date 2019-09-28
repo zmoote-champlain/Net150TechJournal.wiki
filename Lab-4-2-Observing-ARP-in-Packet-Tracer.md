@@ -56,3 +56,9 @@ Step 11: Screenshot of Successful Ping - 2 Points
 Step 12: Mac Address Table - 2 Points
 Step 13: Screenshot of all 4 PC's
 8 Points Total
+
+![42_1](https://user-images.githubusercontent.com/55714414/65818433-3387b880-e1df-11e9-9a48-ea2da0ecb1dc.PNG)
+![42_2](https://user-images.githubusercontent.com/55714414/65818434-3387b880-e1df-11e9-9cb9-7c5694c3e759.PNG)
+![42_3](https://user-images.githubusercontent.com/55714414/65818435-3387b880-e1df-11e9-93f4-6ff5db05dc96.PNG)
+![42_4](https://user-images.githubusercontent.com/55714414/65818436-3387b880-e1df-11e9-8886-52b4e54063a8.PNG)
+![42_5](https://user-images.githubusercontent.com/55714414/65818437-3387b880-e1df-11e9-9748-8591a0647424.PNG)
