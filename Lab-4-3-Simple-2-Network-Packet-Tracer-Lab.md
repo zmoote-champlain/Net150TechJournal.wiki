@@ -53,3 +53,8 @@ Tech Journal Entry
 ⦁	Document how to save configurations on routers
 ⦁	Enter useful Packet Tracer Tips/Tricks you pick up
  
+![43_1](https://user-images.githubusercontent.com/55714414/65818438-3387b880-e1df-11e9-989c-2b7cf4529c14.PNG)
+![43_2](https://user-images.githubusercontent.com/55714414/65818439-3387b880-e1df-11e9-88b0-f0aabc4b02da.PNG)
+![43_3](https://user-images.githubusercontent.com/55714414/65818440-3387b880-e1df-11e9-8959-67a3ddb1121c.PNG)
+![43_4](https://user-images.githubusercontent.com/55714414/65818441-3387b880-e1df-11e9-9b9f-0fcf84ad593c.PNG)
+![43_5](https://user-images.githubusercontent.com/55714414/65818442-3387b880-e1df-11e9-833a-ba548f2a8ffc.PNG)
