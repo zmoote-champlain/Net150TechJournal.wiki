@@ -16,6 +16,7 @@ A static IP can be defined as manually pre-setting the IPv4 address of a network
 
 A dynamic IP can be defined as a IP that is assigned by the router, and can be changed on the fly when another device disconnects from the network.
 
+![22_1](https://user-images.githubusercontent.com/55714414/65818406-31bdf500-e1df-11e9-9a05-f0c5057de59b.PNG)
 
 Answering questions:
 1) What is this number?: The number is the MAC address, in hexadecimal form. Mine is 2c:4d:54:f1:92:aa
