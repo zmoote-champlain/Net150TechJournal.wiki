@@ -1,0 +1,1 @@
+[Moote_ClassLab7-2.docx](https://github.com/zmoote-champlain/TechJournal/files/3827391/Moote_ClassLab7-2.docx)
