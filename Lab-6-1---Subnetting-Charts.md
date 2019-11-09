@@ -1,0 +1,5 @@
+![Lab 6-1 Question 1](https://user-images.githubusercontent.com/55714414/68530015-57f0ad80-02d2-11ea-8dc6-f1b9560874f9.PNG)
+![Lab 6-1 Question 2](https://user-images.githubusercontent.com/55714414/68530016-5a530780-02d2-11ea-9926-9c5646bf0bc1.PNG)
+![Lab 6-1 Question 3](https://user-images.githubusercontent.com/55714414/68530020-5d4df800-02d2-11ea-8a59-cccae1261421.PNG)
+![Lab 6-1 Question 4](https://user-images.githubusercontent.com/55714414/68530021-5fb05200-02d2-11ea-8975-69d01f636c20.PNG)
+![Lab 6-1 Question 5](https://user-images.githubusercontent.com/55714414/68530022-6212ac00-02d2-11ea-8c7b-04ce6d7230a1.PNG)
