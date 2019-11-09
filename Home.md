@@ -15,3 +15,4 @@ Below, I will link to separate pages for each of my Labs.
 [Lab 4-2](https://github.com/zmoote-champlain/TechJournal/wiki/Lab-4-2-Observing-ARP-in-Packet-Tracer)
 [Lab 4-3](https://github.com/zmoote-champlain/TechJournal/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-Lab)
 [Lab 5-1](https://github.com/zmoote-champlain/TechJournal/wiki/Lab-5-1---Simple-Routing)
+[Lab 6-1](https://github.com/zmoote-champlain/TechJournal/wiki/Lab-6-1---Subnetting-Charts)
